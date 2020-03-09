@@ -5,7 +5,9 @@ Save Tokyo city from the latest invasion as an adorable form of Godzilla with fi
 ## Technologies
 
 • Vanilla JS – used for core implementation
+
 • HTML & CSS – used for styling
+
 • Google Firebase – used to store high scores
 
 ## Timeline
